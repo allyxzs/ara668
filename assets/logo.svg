@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="Placa de restaurante com estrelas douradas do ARA 668">
+  <rect x="8" y="8" width="176" height="176" rx="18" fill="#96553f"/>
+  <path d="M8 44 h176 v-18 a18 18 0 0 0 -18 -18 H26 a18 18 0 0 0 -18 18 z" fill="#2e4634"/>
+  <rect x="40" y="8" width="24" height="36" fill="#f3e2c7"/>
+  <rect x="88" y="8" width="24" height="36" fill="#f3e2c7"/>
+  <rect x="136" y="8" width="24" height="36" fill="#f3e2c7"/>
+  <rect x="24" y="62" width="144" height="86" rx="10" fill="#2e4634" stroke="#c9a227" stroke-width="5"/>
+  <text x="96" y="92" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#f7ead2">668</text>
+  <text x="52" y="132" text-anchor="middle" font-size="30" fill="#e8b921">★</text>
+  <text x="82" y="132" text-anchor="middle" font-size="30" fill="#e8b921">★</text>
+  <text x="112" y="132" text-anchor="middle" font-size="30" fill="#e8b921">★</text>
+  <text x="142" y="132" text-anchor="middle" font-size="30" fill="#a98a3a">★</text>
+</svg>
